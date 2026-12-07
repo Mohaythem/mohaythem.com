@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="Mohamed Haythem — Computer Science student at Sohag University." />
+<link rel="icon" href="data:," />
+<title>Mohamed Haythem</title>
+<style>
+  :root{
+    --bg:#ffffff; --ink:#111111; --muted:#555555; --line:#e5e5e5;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#111111; --ink:#f5f5f5; --muted:#a3a3a3; --line:#2a2a2a; color-scheme: dark; }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height:1.6; -webkit-font-smoothing:antialiased;
+  }
+  main{
+    max-width:560px; margin:0 auto; padding:72px 24px 48px;
+    min-height:100svh; display:flex; flex-direction:column; justify-content:center;
+  }
+  h1{ font-size:40px; line-height:1.1; letter-spacing:-0.03em; margin:0; font-weight:800; }
+  p{ font-size:18px; color:var(--muted); margin:14px 0 0; }
+  nav{ margin-top:32px; display:flex; flex-direction:column; gap:4px; }
+  nav a{
+    display:flex; align-items:center; justify-content:space-between;
+    min-height:48px; padding:10px 2px;
+    color:var(--ink); text-decoration:none; font-weight:600; font-size:17px;
+    border-bottom:1px solid var(--line);
+  }
+  nav a span:last-child{ color:var(--muted); font-weight:400; }
+  nav a:active{ opacity:.6; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Mohamed Haythem</h1>
+  <p>Computer Science student at Sohag University, learning Data Science &amp; AI.</p>
+  <nav aria-label="Links">
+    <a href="https://github.com/Mohaythem" target="_blank" rel="noopener"><span>GitHub</span><span>→</span></a>
+    <a href="https://x.com/Mohaythem_0" target="_blank" rel="noopener"><span>X — @Mohaythem_0</span><span>→</span></a>
+    <a href="https://github.com/Mohaythem/TBD-Movies" target="_blank" rel="noopener"><span>TBD-Movies</span><span>→</span></a>
+  </nav>
+</main>
+</body>
+</html>
